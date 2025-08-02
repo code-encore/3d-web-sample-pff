@@ -1,7 +1,5 @@
 
-<a href="https://www.youtube.com/watch?v=BW2H0es4s58&list=PL67b5wgxuUtAP2ckCBi-ryBaZnRZi2nTj&index=6" target="_blank">
   <img src="./thumbnail.png" alt="Thumbnail"/>
-</a>
 
 ## Introduction: 
 #### Create a Stunning 3D Portfolio Website | HTML, CSS, JavaScript & Spline Tutorial
@@ -22,7 +20,6 @@
 
 
 ---
-## Watch the full tutorial on YouTub
-<a href="https://www.youtube.com/watch?v=BW2H0es4s58&list=PL67b5wgxuUtAP2ckCBi-ryBaZnRZi2nTj&index=6">
+## Watch the full tutorial on YouTube
   <img src="./youtube.png" alt="youtube"/>
 </a>
